@@ -6,7 +6,7 @@ This repository is a set of original, runnable programming exercises and small p
 2026 for Milad Akbari, with substantial help from an AI assistant (Claude by Anthropic), which wrote most of the code,
 tests and documentation.
 
-Its commit history places the work on a timeline from 2017 to 2026. The timeline is simulated:
+Its commit history places the work on a timeline from 2015 to 2026. The timeline is simulated:
 
 - **Author dates** are assigned by a script.
 - **Committer dates** are the real creation times. `git log --format='%h %ad | %cd'` shows both.
@@ -14,6 +14,9 @@ Its commit history places the work on a timeline from 2017 to 2026. The timeline
   programming work. Exercises arrive in separate commits that never touch that folder.
 - **Provenance:** the final commits add the generator, its plan and a manifest. The manifest maps every commit to its
   assigned author date, its real generation time and what it contains.
+- **2015:** `cpp/hello_world` was added by hand in December 2026, in one commit whose author date is set to
+  22 September 2015. It is outside the generated plan, and it has no manifest line because a commit can't contain its
+  own hash. Its `Author-Date-Simulated: true` trailer and its real committer date mark it. 2016 has no commits.
 
 It is **not** recovered work. It's not a record of past employment, of collaboration with anyone, or of experience in
 the years its dates show.
@@ -35,6 +38,7 @@ the years its dates show.
 | `typescript/async-utils` | TypeScript | concurrency-limited map, retry with backoff, debounce and throttle |
 | `typescript/rate-limiter` | TypeScript | token bucket and sliding-window log |
 | `typescript/http-router` | TypeScript | router with 404/405, middleware and a `node:http` adapter |
+| `cpp/hello_world` | C++ | prints `Hello, World!` |
 
 Each folder has its own README that explains the approach and the trade-offs. Where possible, the tests compare
 against a reference: the standard library, brute force or a model implementation. Hand-picked examples alone miss
